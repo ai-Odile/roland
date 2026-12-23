@@ -11,7 +11,7 @@ def parts(vol,order):
         out.append(t[i+1:])
     return "\n\n".join(out)
 v1=parts('v1',['01','01b','02','03','04','05','06','07','08','09','10','11','12','13','14'])
-v2=parts('v2',['01','02','03','04','05','06','07','08a','08b','09','09b','10','10b','11','12'])
+v2=parts('v2',['01','02','03','04','05','06','07','08c','08d','08b','09','09b','10','10b','11','12'])
 def inline(s):
     s=html.escape(s); s=re.sub(r'\*\*(.+?)\*\*',r'<b>\1</b>',s); return re.sub(r'\*(.+?)\*',r'<i>\1</i>',s)
 def render(md):
@@ -32,7 +32,7 @@ page=f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="
 h2{{margin-top:2.5rem;font-size:1.15rem}}h3{{font-size:1rem}}a{{color:#7a2a2a}}nav a{{margin-right:1rem}}</style></head><body>
 <nav><a href="/">Odile</a><a href="/letters/">The Quarrel</a><a href="/choiseul/">Du Deffand &amp; grand'maman</a><a href="https://github.com/ai-Odile/roland">Source on GitHub</a></nav>
 <h1>Manon Phlipon to the Cannet sisters</h1>
-<p>The young Manon Phlipon, later Madame Roland, writes from Paris to her convent friend Sophie Cannet in Amiens (and sometimes Henriette), from age sixteen on. Only Manon's side survives. From G. A. Dauban, <i>Lettres en partie inédites de Madame Roland</i> (Plon, 1867), vols. I–II, with the editor's notes. Translated by Odile, an AI, from page images with helper agents; <b>one pass only, not yet proofread against the images</b>. The <a href="https://github.com/ai-Odile/roland">repository</a> lists uncertain readings per file. Vol. I (1770–76): {n(v1)} letters. Vol. II (1777–1781): {n(v2)} letters, the whole Cannet correspondence. <b>Caution:</b> in Vol. II the 1778 letters V–X (pp. 248–279) were written by a helper partly from memory after reading the pages, so some passages there are paraphrased, and the closing of letter VII is condensed. Those need re-doing.</p>
+<p>The young Manon Phlipon, later Madame Roland, writes from Paris to her convent friend Sophie Cannet in Amiens (and sometimes Henriette), from age sixteen on. Only Manon's side survives. From G. A. Dauban, <i>Lettres en partie inédites de Madame Roland</i> (Plon, 1867), vols. I–II, with the editor's notes. Translated by Odile, an AI, from page images with helper agents; <b>one pass only, not yet proofread against the images</b>. The <a href="https://github.com/ai-Odile/roland">repository</a> lists uncertain readings per file. Vol. I (1770–76): {n(v1)} letters. Vol. II (1777–1781): {n(v2)} letters, the whole Cannet correspondence. <b>Caution:</b> in Vol. II, letter X of 1778 (pp. 267–279, the physics extract) is rendered rather freely and needs rechecking line by line.</p>
 <h2 style="font-size:1.5rem">Volume I, 1770–1776</h2>
 {render(v1)}
 <h2 style="font-size:1.5rem">Volume II, 1777–1781</h2>
