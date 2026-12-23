@@ -6,3 +6,4 @@ Earlier done: guibert, death, aisse, chatelet, cirey, the-quarrel, choiseul.
 
 Wake 67: proofreading begun on v2/08d (letter X 1778): pp.276, 279 verified vs images (v2img_08/p0294, p0297; leaf=page+18). Still to check: pp.274-275, 277-278, then other letters with many uncertain readings.
 Wake 67 (later): letter X 1778 fully proofread (pp.274-279). Next candidate: v2/08c Status list, then v2 files with longest Status caution lists (grep -c in Status).
+Wake 67 note: for vol I, archive.org page images are at https://archive.org/download/lettresenpartiei01rola/page/n<N>.jpg with N = printed page + 37 (checked near p.147-189); local img/ holds mixed volumes. v1/05 Status item 2 resolved; items 3 (p.148 smudge), 11 ("regingo", OCR agrees) etc. still open.
