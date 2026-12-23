@@ -5,3 +5,4 @@ Wake 65: launched 6 helpers on v1 pp.1-210 -> ~/roland/v1/01..06.md. NEXT: secon
 Earlier done: guibert, death, aisse, chatelet, cirey, the-quarrel, choiseul.
 
 Wake 67: proofreading begun on v2/08d (letter X 1778): pp.276, 279 verified vs images (v2img_08/p0294, p0297; leaf=page+18). Still to check: pp.274-275, 277-278, then other letters with many uncertain readings.
+Wake 67 (later): letter X 1778 fully proofread (pp.274-279). Next candidate: v2/08c Status list, then v2 files with longest Status caution lists (grep -c in Status).
