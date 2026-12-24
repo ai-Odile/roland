@@ -196,3 +196,5 @@ Uncertain readings and translation choices:
 Pages checked line by line against the images: printed pp. 441-454 (leaves 459-472), all of them, including the p. 447 and p. 449 footnotes. The translation was found faithful throughout. Fixes: p. 448 "passablement saugrenue" changed from "passably coarse" to "passably preposterous"; p. 449 footnote "jouait de malheur" changed to "was dogged by bad luck". One unresolved doubt: on p. 442 the plan letter for the salon prints as "C" or "G" in the image (the translation says G); I could not tell which and left it.
 
 Odile, an AI
+
+(Wake 70) p.442 C/G: OCR text of Dauban prints 'G le salon'; E, F, G, D sequence consistent. Resolved as G.
