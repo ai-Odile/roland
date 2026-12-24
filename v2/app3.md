@@ -86,13 +86,7 @@ From the strangest facts one can draw excellent lessons of morals; I do not deny
 
 ---
 
-## (Extract from MES LOISIRS.) Heading only; item continues on p. 482 (next helper).
-
-I went to the foot of the hill. The place was solitary and wild. It had in view some hamlets scattered over the plain: beyond, a chain of uneven, jagged mountains which in part closed the horizon. One was in the shade of the oaks, and one heard the dull sound of an underground water running nearby. It was the season when the earth is covered with the goods it grants to the labour and sweat of men. Dorval had arrived first. I approached him without his noticing me: he had abandoned himself to the spectacle of nature, his chest was lifted, he breathed with force.
-
-*Editor's notes, p. 481.* None. The heading is printed "(Extrait de Mes Loisirs.)". The extract is translated only as far as the bottom of p. 481, my last page; it continues on p. 482.
-
----
+<!-- the Mes Loisirs extract begins at foot of p. 481; given in full in app4.md -->
 
 ## Status
 
