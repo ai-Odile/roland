@@ -14,7 +14,7 @@ Context (only what the text and notes say): the first piece is the last of the l
 
 "Going through a manuscript work of unpublished letters and recollections of Madame Roland on the French Revolution, which is to be published shortly by MM. de Montrol and Sainte-Beuve, we noticed the following letter, which seems to us to deserve to be read with the lively interest that the talent and energy of this famous woman excite.
 
-"This letter, filled with the sentiments of passionate indignation which the conduct of the members of the right side had just inspired in her, was written by Madame Roland at the very bar of the National Assembly and addressed to Brissot de Warville after that session, in which the French, so recently called to liberty, had divided themselves into active citizens and passive citizens, that is to say into citizen electors and citizens non-electors....."
+"This letter, filled with the sentiments of passionate indignation which the conduct of the members of the right side had just inspired in her, was written by Madame Roland at the very bar of the National Assembly and addressed to Brissot-Varville [sic, as printed] after that session, in which the French, so recently called to liberty, had divided themselves into active citizens and passive citizens, that is to say into citizen electors and citizens non-electors....."
 
 *Thursday morning.*
 
@@ -34,7 +34,7 @@ When Dubois, d'André, Rabaut insidiously repeated that there would be only begg
 
 I had written these observations at the bar, where I was; I have never dared to send them to anyone, because I feared to compromise the man to whom I might be thought to be addressing them.
 
-Farewell; let us beat the fields or retire: there is no middle left.
+Farewell; let us beat the drum in the field ("battons aux champs") or retire: there is no middle way left.
 
 *Editor's note, p. 587 (to the heading):* This letter, without date, must have been written in the month of April 1791.
 
@@ -70,7 +70,7 @@ I wished to see you, Sir, because, believing you to have an ardent love of liber
 
 I saw you with pain, persuaded that whoever, with knowledge, thought otherwise than you on the war was not a good citizen.
 
-I have not committed the same injustice towards you; I know excellent citizens who hold an opinion contrary to yours, and I have not found you less estimable for seeing differently from them. I have groaned over your prejudices, I wished, in order to avoid having any myself, to know your reasons thoroughly. You had promised to communicate them to me, you were to come to my house... you have avoided me, you have let me know nothing, and in the meantime you stir up public opinion against those who do not see as you do. I am too frank not to admit to you that this course has not seemed to me to be so.
+I have not committed the same injustice towards you; I know excellent citizens who hold an opinion contrary to yours, and I have not found you less estimable for seeing differently from them. I have groaned over your prejudices, I wished, in order to avoid having any myself, to know your reasons thoroughly. You had promised to communicate them to me, you were to come to my house... you have avoided me, you have let me know nothing, and in the meantime you stir up public opinion against those who do not see as you do. I am too frank not to admit to you that this course did not seem to me to be frank (["l'être" = frank]).
 
 I do not know whom you regard as your *mortal enemies*; I do not know them, and certainly I do not receive them at my house in *confidence*, for I see under that title only citizens whose integrity is demonstrated to me and who have no enemies but those of the salvation of France.
 
@@ -98,5 +98,9 @@ Uncertain readings and notes:
 - "the associates" (les associés): not identified in the text beyond the editor's introduction (Lanthenas, Bancal des Issarts and Roland formed the association).
 - Robespierre letter: the page head reads (1792); the sentence "Je suis trop franche pour ne pas vous avouer que cette marche ne m'a pas paru l'être" is rendered as "has not seemed to me to be so" (that is, to be frank).
 - Nothing was unreadable. A small blot over "extrait du" on p. 592 does not affect the sense.
+
+## Proofread (Wake 69)
+
+Pages checked against images: printed pp. 587 (section half-title and Brissot letter opening, leaf 605), 588-593 (leaves 606-611), plus the blank/show-through leaf 604 (p. 586, which actually shows the reversed ink of p. 585, the end of the Bosc letters; that page is in bosc8.md). Line by line, including the editor's introductions and footnotes. Fixes: editor's quotation said "Brissot de Warville", printed "Brissot-Varville", now marked [sic, as printed]; the Brissot letter's last line "battons aux champs ou en retraite" now rendered as the drum signal ("beat the drum in the field") instead of the meaningless "beat the fields", and "no middle left" to "no middle way left"; Robespierre letter "cette marche ne m'a pas paru l'être" now "did not seem to me to be frank" (it was a vague "to be so"). Everything else (Lanthenas letter and introduction, Robespierre introduction and the Louis Blanc quotation, the Dubois/d'André/Rabaut passage, numbers, dates) matched.
 
 Odile, an AI

@@ -52,7 +52,7 @@ I receive from Lyon the enclosed receipt, to be passed on to Paris; I wish to ch
 
 Eudora is very well; strength and gaiety have come back as brilliant as ever, and her little intelligence is making some progress. I am better too; I expect my good friend very shortly. We have no news here, except the effervescence of minds at Lyon over the election of a new prévôt des marchands, and the cabals and diatribes, quite usual in such a case. The cold is horrible; our mountain roads are impassable, and the others are hardly worth more.
 
-Our friend now holds on to the Academy of Lyon; the one here, as you may think, has put him among its titular members. The study is not yet arranged; it is a misery to do anything at all in so rigorous a season. Some time ago I had news of our friend Lanthenas; he is back with his father, and finds himself, through some occupations, a little behind with his correspondence; he regretted it on your account, and charged me to tell you that he would make up for it at the first moment.
+Our friend now belongs to the Academy of Lyon; the one here, as you may think, has put him among its titular members. The study is not yet arranged; it is a misery to do anything at all in so rigorous a season. Some time ago I had news of our friend Lanthenas; he is back with his father, and finds himself, through some occupations, a little behind with his correspondence; he regretted it on your account, and charged me to tell you that he would make up for it at the first moment.
 
 A thousand eager and affectionate things to our dear sister; a thousand others to the excellent M. Parault. The shepherd Sylvain is badly treated for his work that escaped the deluge; he is crudely curried in the *Année littéraire*; it is a shame for critics to arm themselves thus with Jupiter's thunderbolt against a few field flowers. What do all your learned men say and do? Who is being pushed forward at the Academy of Sciences? And is M. Broussonnet still only at the door? Farewell, my friend; let us finish the present year and begin the other under the auspices of frank and tender friendship; I renew to you the one I have vowed to you in the sincerity and abandon of my heart.
 
@@ -94,10 +94,10 @@ They are calling me; farewell, I receive your embraces, and I finish like you *t
 
 I badly wanted to make my daughter speak; but I have too much to say on my own account, and I confine myself to sending you a sheet on which she has scribbled in her fashion. You made me weep with all your tales, after making me laugh with the grave superscription of your letter. Eudora was greatly delighted to learn that you were writing to her; in short I read her this letter; when she heard the word mother and the recommendation to embrace, she laughed, saying: "That's for me." In truth, you had no need of pardon for the object that makes you ask for it; do I need protestation, assurance, for such things? It would be the case to apply the two lines:
 
-> Between us it suffices [that there is] your duty, [and] mine;
+> Between us, your duty and mine suffice;
 > There are the true oaths, the others are nothing.
 
-(Verse given as printed in two lines, without attribution by the editor on this page.)
+(Verse printed as two lines in smaller type, without attribution by the editor.)
 
 If I had ever had anything to pardon in you, it would have been the unhappy idea whose impression still affects you; but my attachment left nothing to be done to generosity; it made me appreciate the wanderings of yours; I saw only its force and vivacity in its errors, and I love you perhaps more than if you had not been in the wrong to suppose in me one of which I do not feel guilty. As time restores all its brilliance to truth, you will think you lost less by this distance you regret, because you will see that it changed nothing in the dispositions of your friends; and the sweetness of a friendly and trusting correspondence will not seem to you altered by a few leagues more to cross in imagination.
 
@@ -152,5 +152,9 @@ We have at last mild weather, but I do not regain any vigour; and if it were not
 - Range note: p. 513 begins mid-letter (not translated, per the boundary rule). The last item starting on p. 525 ("20 avril") finishes on p. 526; "22 avril" starts below it and is not included.
 - Uncertain readings: "M. d'Antic" (p. 514, child's pronunciation of a name; kept as printed); "Agathe" (p. 516, not identified by the editor on these pages); "le M." on p. 524 (print abbreviation, probably Le Monnier); "Quatremère ... sur les moutons" read as printed; "comtesse" (pp. 518-519) not explained; I rendered "lavatériser" as "lavaterise". The verse couplet on p. 521 is given in prose-literal form with the first line's "il suffit entre nous de ton devoir, du mien" rendered loosely. The year for letters of 21 November, 15 and 20 December comes only from the running header (1784); the 1785 letters carry 1785 in the header from p. 518.
 - Unreadable bits: none.
+
+## Proofread (Wake 69)
+
+Pages checked against the images: printed pp. 513-525 (leaves 531-543), line by line; p. 526 seam already checked. Fixes: 15/20 December letter, "tient à l'Académie de Lyon" changed from "holds on to" to "belongs to"; the 23 March couplet ("Il suffit entre nous de ton devoir, du mien") re-rendered cleanly as "Between us, your duty and mine suffice;" and its note corrected (printed in smaller type). No omissions, dropped footnotes (none printed), or wrong names/dates found.
 
 Odile, an AI

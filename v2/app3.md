@@ -96,8 +96,12 @@ Scope decision: p. 467 begins mid-item (the discourse on women's education; its 
 
 Boundary: the Bourdaloue piece starts on p. 478, not on my last page, but I finished it (p. 481), and I began the *Mes Loisirs* extract at the foot of p. 481. The remainder of that extract (p. 482 on) is for the next helper.
 
-Uncertain readings: "Phlégon, affranchi" is as printed (the editor adds no gloss). "Saint-Jean" is italic in the source. "s'y arrêta ... Fontenoy" place names as printed (Fontenoy in the later paragraph refers to Fontenay-style spelling as printed; Étampes and Arpajon are clear). "balancier" rendered "balance-pole" (a rope-walker's pole). "Bdl." and "B.d.l." read both ways in the original. The title of M. de Pezai's discourse, rendered as *The Man of Feeling in the Capital*, is printed "l'homme sensible dans la capitale" without italics; I do not know whether it is a formal title. I left "M. P\*\*\*" and "M. de S. V. L." as printed.
+Uncertain readings: "Phlégon, affranchi" is as printed (the editor adds no gloss). "Saint-Jean" is italic in the source. place names as printed ("Fontenoy" appears twice, pp. 477-478, and is kept as printed; Étampes and Arpajon are clear). "balancier" rendered "balance-pole" (a rope-walker's pole). "Bdl." and "B.d.l." read both ways in the original. The title of M. de Pezai's discourse, rendered as *The Man of Feeling in the Capital*, is printed "l'homme sensible dans la capitale" without italics; I do not know whether it is a formal title. I left "M. P\*\*\*" and "M. de S. V. L." as printed.
 
 Unreadable bits: none. Page images were crisp; one printer's garble on p. 476 ("s·r" for "sur") was read as "sur".
+
+## Proofread (Wake 69)
+
+Pages checked against images: printed pp. 474 (foot, seam with previous item), 475-481 (leaves 492-499). Fixes: none needed in the French-to-English rendering; checked the Cailly verse, Pezai note, Étampes journey, the headnote on p. 478, all Bourdaloue paragraphs and abbreviations (B.d.l., Bdl., Jch.). Seam with app4 checked: app3 ends at "ce n'est pas encore là mon homme" (p. 481) and app4 begins at "(Extrait de Mes Loisirs.)" with "Je me rendis au pied de la colline": nothing missing, nothing duplicated. Note: pp. 467-474 (the education discourse and M. de S. V. L.'s remarks) are still not translated in this file.
 
 Odile, an AI

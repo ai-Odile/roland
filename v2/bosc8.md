@@ -56,7 +56,7 @@ I cannot tell you about our life and our country rambles; the republic is neithe
 
 We have received the English consignment of goods for our doctor, more of a doctor than ever in this country, where he cures all the sick, preaching and laying on hands in the manner of Christ, but troubling himself less than He did about making people pay tribute to Caesar. Indeed, our representatives take quite enough care to secure or increase the tax, much more than to enlighten us about the use of the funds. So, Parisian though I am, I will say that you are nothing but Myrmidons as long as you do not get yourselves better informed on the subject of finance and its wise administration. Look at housewives, who know the weak and strong points of households as of empires; and once nobody keeps watch over the cooking pot, all the philosophy in the world cannot prevent a collapse.
 
-Enclosed are some dispatches which you will be so good as to see forwarded to their destination. I imagine you received ours for London, of which one hears nothing often.
+Enclosed are some dispatches which you will be so good as to see forwarded to their destination. I imagine you received ours for London, of which one does not often hear anything.
 
 Our friend is still held by the leg; but I think that within a week we shall go to Lyon, where the municipal officers are very well chosen. I no longer hear anything about what follows from the elections for the mayor, etc.; we shall go and see what it means. As for my health, I speak of it only when it is *à quia* [at a standstill, struck dumb]; otherwise it is the business of my courage, and I say not a word.
 
@@ -64,7 +64,7 @@ Farewell, be always our good friend.
 
 ## 20 December.
 
-So have the manner of ministerial responsibility decreed; so have your executive power bridled; so have the national guards organised: a hundred thousand Austrians are assembling on your frontiers; the Belgians are beaten; our money is leaving, without anyone looking at how; the princes and the fugitives are being paid, and they are having arms made with our funds to subjugate us... By God! Parisians though you are, you see no further than your nose, or you lack the vigour to make your Assembly move! It is not our representatives who made the revolution; apart from some fifteen, the rest are beneath it: it is *public opinion*, it is the *people*, who always go well when that opinion directs them rightly; and it is in Paris that the seat of that opinion lies. So finish your work, or expect to water it with your blood.
+Do have the mode of ministerial responsibility decreed; do have your executive power bridled; do have the national guards organised: a hundred thousand Austrians are assembling on your frontiers; the Belgians are beaten; our money is leaving, without anyone looking at how; the princes and the fugitives are being paid, and they are having arms made with our funds to subjugate us... By God! Parisians though you are, you see no further than your nose, or you lack the vigour to make your Assembly move! It is not our representatives who made the revolution; apart from some fifteen, the rest are beneath it: it is *public opinion*, it is the *people*, who always go well when that opinion directs them rightly; and it is in Paris that the seat of that opinion lies. So finish your work, or expect to water it with your blood.
 
 Farewell; citoyenne and friend to life and to death.
 
@@ -101,5 +101,9 @@ END OF THE LETTERS TO BOSC.
 - Pages read from images: printed pp. 578-585 (leaves 596-603), all legible. The recueil ends on p. 585 with "FIN DES LETTRES A BOSC"; the volume continues (letters to Brissot etc.) and runs to p. 599 plus the table, so it does not end mid-recueil. Images saved in `~/roland/v2img_15/p0596.jpg` to `p0603.jpg`.
 - Uncertain readings: "rodomont" (image; OCR had "lodomont"); "Tirez-vous à arrêter de là" (7 Feb.) is odd French and my rendering is a guess at the sense; "à quia" given as the editor prints it (italic); "pacotille" rendered "consignment of goods"; the 8 October heading has footnotes 1 and 2 at the foot of p. 582, which I placed together under that heading; the heading of the 15 August letter carries the editor's footnote on p. 579; its own footnote on the "triumvirate" is on p. 580. The 7 February letter gives no year in its heading. "Lanthenas" is the editor's guess for "the doctor" and I have kept it as his.
 - Unreadable: nothing.
+
+## Proofread (Wake 69)
+
+Pages checked against images: printed pp. 578-585 (leaves 596-603), line by line, including the editor's footnotes (pp. 579, 580, 582) and Bosc's note on p. 585. Fixes in the 20 December letter: "So have ... decreed" rendered as the imperative it is ("Faites donc décréter..." = "Do have ... decreed; do have ... bridled; do have ... organised"); in the 8 October letter, "of which one hears nothing often" smoothed to "of which one does not often hear anything". All else (names, numbers such as 51 orders, 6,000 voters, 400 men, 100,000 Austrians, dates, the 7 February heading with no year) matched the scans. The top lines of p. 578 belong to the 22 January 1790 letter, which is in bosc7.md and agree with its ending ("keep watch and preach").
 
 Odile, an AI

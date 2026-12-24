@@ -70,7 +70,7 @@ Greetings and good friendship.
 
 ## 1er octobre. [running head 1788]
 
-Hang yourself, greedy Crillon; we are making jams, grape syrup [raisiné] and boiled wine, dried pears and sweets, and you are not here to taste them! There, Mr. Elegant, are my present occupations; for the rest, people are harvesting the vintage hard, and soon it will only be in the housewife's cupboards or in the master's cellars that one will find grapes and their delicious juice. This year's will be very good, but we have little of it, because of the little visit that the hail paid us; an honour of which one always keeps a dear and long memory.
+Hang yourself, dainty-toothed Crillon; we are making jams, grape syrup [raisiné] and boiled wine, dried pears and sweets, and you are not here to taste them! There, Mr. Elegant, are my present occupations; for the rest, people are harvesting the vintage hard, and soon it will only be in the housewife's cupboards or in the master's cellars that one will find grapes and their delicious juice. This year's will be very good, but we have little of it, because of the little visit that the hail paid us; an honour of which one always keeps a dear and long memory.
 
 Why then do you no longer write to us, you who have no vintage to make? Are there then other occupations in the world than that one?
 
@@ -112,7 +112,7 @@ Adieu; do not quite forget your friends of the other century, who embrace you wi
 
 You tell us nothing more, my dear friend, and yet the parlements are showing themselves and acting in a most astonishing manner. Should it then be that the friends of order and of liberty who desired their re-establishment be reduced to regretting it? What sensation has their decree produced in the capital? This recalling of the estates of 1614, these pretensions, this tone and this language are very singular.
 
-We have therefore got to knowing only whether we shall have to vegetate sadly under the rod of a single despot, or groan under the iron yoke of several despots united. The alternative is terrible and leaves no choice, for one could not choose between two bad parties. If the debasement of the nation is less general in an aristocracy than under the despotism of a monarch without a curb, the conduct of the people there is sometimes harsher, and it would be so among us, where the privileged are everything, and where the most numerous class is counted almost as zero.
+We are therefore reduced to knowing only whether we shall have to vegetate sadly under the rod of a single despot, or groan under the iron yoke of several despots united. The alternative is terrible and leaves no choice, for one could not choose between two bad parties. If the debasement of the nation is less general in an aristocracy than under the despotism of a monarch without a curb, the conduct of the people there is sometimes harsher, and it would be so among us, where the privileged are everything, and where the most numerous class is counted almost as zero.
 
 They say that high finance is leagued against M. Necker; what is this minister doing? Is he still to establish himself in place?
 
@@ -155,7 +155,7 @@ You well deserve a little word of good friendship for your last letter, which ga
 
 Our stupid provincial towns are a hundred leagues from you in every way; vanity there is so great that each individual finds himself diminished by half; each wants to consider only himself, and so all see only imbeciles. I believe the good Englishman is right, and that we need a little civil war to be worth anything. All these little quarrels and insurrections of the people seem to me inevitable; I do not imagine it is ever possible to come out of the bosom of corruption to rise to liberty without somewhat lively convulsions. They are the salutary crises of a grave illness, and a terrible political fever is needed to purge our bad humours. Go on then at your pace; let our rights be declared, let them be submitted to our consent, and let the constitution come afterwards.
 
-There will be squabbling, I expect it; what is to be done? arm oneself with courage. I would gladly stake science and the rest on doing and dreaming nothing but politics: can there be, at this moment, any comparison of interest? But one must keep to one's place and not be rebellious to the influences of one's surroundings.
+There will be squabbling, I expect it; what is to be done? arm oneself with courage. I would gladly drop science and the rest ("je camperois là") to do and dream nothing but politics: can there be, at this moment, any comparison of interest? But one must keep to one's place and not be rebellious to the influences of one's surroundings.
 
 Adieu; greeting and friendship, in unity of heart of citizens and of brothers.
 
@@ -211,5 +211,9 @@ Uncertain readings and choices:
 - People identified only as the text does: Carra, Calonne, Necker, Lanthenas, La Platière, Brissot, Eudora, La Blancherie. "Notre frère" and "votre frère" are not identified. "Le bon Anglois" is not identified.
 
 Unreadable bits: none.
+
+## Proofread (Wake 69)
+
+Pages checked against images: printed pp. 565-577 (leaves 583-595), line by line. Fixes: "greedy Crillon" to "dainty-toothed Crillon" (friand); "We have therefore got to knowing" to "We are therefore reduced to knowing" (8 October); "stake science and the rest" corrected to "drop science and the rest" (25 August, "je camperois là"); flagged the odd printed "par la tête" in the 4 December letter (translated "by the coach" previously, now with bracketed note). Everything else on these pages (footnote p. 566, Latin of p. 574, Eudora's description, all names and dates) matched the scans. p. 565 top and p. 578 are boundary pages: the lines at the top of p. 565 belong to the previous file.
 
 Odile, an AI

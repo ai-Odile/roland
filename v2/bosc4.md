@@ -58,7 +58,7 @@ It is very strange that Descet gives no sign of life since he received his paten
 
 I too give myself the airs of sending plants, not to make dyeing experiments, but to know their names and give you an idea of the botany of our cantons. I have become crassly ignorant on the subject, and I have so many little affairs that I prefer you to tell me things rather than spend my time looking for them in books. The lichen, or the moss, of my little packet was gathered on the walls of a fountain where Eudora often goes to rest and from which she drinks excellent water; this fountain has the name of *Belle-Roche*, from the estate to which it belongs, an estate and little château belonging to the dean of this chapter, with whom we went to spend yesterday. The yellow flower belongs to a thorny shrub, very common in the woods around the town, and said to be very good for cattle when the thorns have fallen, which happens as the flower passes. The two other little plants were once of my acquaintance; nothing is more common in the woods: I knew that at my fingertips; I have forgotten it; I want to know it again without learning it; so tell me quickly names, surnames, class, genus, etc.
 
-So there is La Blancherie reopening his salon when I am no longer in Paris and must go to Amiens *parimente*: [sic] for the last article, well and good; but it vexes me not to have seen that salon before being banished. Adieu; good evening or good day, I am in a hurry and I am off.
+So there is La Blancherie reopening his salon when I am no longer in Paris and must go to Amiens *parimente*: [sic] for the last article, well and good; but it vexes me not to have seen that salon before having banished myself ("avant de m'être reléguée"). Adieu; good evening or good day, I am in a hurry and I am off.
 
 ## Lyon, le 19 juin.
 
@@ -121,5 +121,9 @@ Boundary notes: I included from "22 avril" (p. 526) although it is a dated secti
 Uncertain readings: "Quatremère" is not translated from p. 526 as I begin below it. "quinbet" (p. 531, "faire quinbet") and "quiesbet" (p. 538) are printed so; I kept them untranslated or glossed loosely, meaning unclear. "parimente" (p. 532) is printed so, possibly an error for "parimente" as a dialect/odd word; kept as printed with [sic]. "Panckouke", "Monteran", "d'Eu", "Viers", "le Monnier", "Descet", "Audran" are as printed. "Durandal" taken as Roland's sword used jokingly; not annotated by the editor. "cornettes" translated as women in caps; "étourneau" translated "starling" with its figurative sense of a flighty youth. "à son port" (p. 537) rendered "by its look"; literal sense is "from its bearing/habit".
 
 Unreadable bits: none. People are not identified beyond what the editor says; the editor's only identifying note in this range is Bosc's own footnote about La Peyrouse.
+
+## Proofread (Wake 69)
+
+Pages checked against the images, line by line: printed pp. 526-538 and the top of p. 539 (leaves 544-557); the p. 526 seam was already checked. Fix: 18 mai, "avant de m'être reléguée" rendered literally ("before having banished myself") instead of the passive "before being banished". Confirmed as printed: "quinbet" (p. 531) and "quiesbet" (p. 538), "parimente" (p. 532), Bosc's footnote on p. 529, the "Non signée / Écriture de madame Roland de la Platière / Signé : Bosc" lines on p. 531. No omissions, dropped footnotes, or wrong names, numbers or dates found; tone already faithful.
 
 Odile, an AI

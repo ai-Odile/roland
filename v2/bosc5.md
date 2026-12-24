@@ -42,7 +42,7 @@ Such advantages are well worth some sacrifices of the purse. However, it is impo
 
 I receive your missives and laugh at your moral lecture; you would address it to many others before finding any who had as little need of it as I. I shall carry your letters to Lyon, where I am going tomorrow with Eudora and a servant, without a nursemaid, because I am to stay only a very short time, and because our little apartment will be full enough with the doctor, who already occupies it, as does my friend, for a fortnight. You may tell the excellent M. Parault, paying him a thousand compliments, that this doctor will still pass through here before dropping into the capital; so let him be patient until next year.
 
-You ask me why I have not written to you at length for some time; I shall answer you with a frankness equal to your own: 1. I have had little leisure; but perhaps I should have found it if I had not believed I felt that my letters interested you a little less than before; I shall not tell you what I based this idea on, I know nothing of it: it is not a judgment, but a feeling. It is even inward enough that I presume, on reflection, that you have not noticed this change yourself. However, it is not great, since you remark on my silence, and I am glad of it. If you had been a woman, I should already have made you a little quarrel of friendship; but without my knowing why or how, I feel not at all indulgent towards your slackness; and when I do not believe in an eagerness, an interest at least equal to mine, mine contracts, and I fall silent quite naturally. Perhaps that will appear to you more proud than generous, and not at all loyal in friendship; I do not know yet; but I am made so.
+You ask me why I have not written to you at length for some time; I shall answer you with a frankness equal to your own: 1. I have had little leisure; but perhaps I should have found it if I had not believed I felt that my letters interested you a little less than before; I shall not tell you what I based this idea on, I know nothing of it: it is not a judgment, but a feeling. It is even inward enough that I presume, on reflection, that you have not noticed this change yourself. However, it is not great, since you remark on my silence, and I am glad of it. If you had been a woman, I should already have made you a little quarrel of friendship; but without my knowing why or how, I feel not at all indulgent towards your kind ("votre engeance", brood); and when I do not believe in an eagerness, an interest at least equal to mine, mine contracts, and I fall silent quite naturally. Perhaps that will appear to you more proud than generous, and not at all loyal in friendship; I do not know yet; but I am made so.
 
 *Editor's notes, p. 543: none printed.*
 
@@ -114,7 +114,7 @@ I write to you only to beg you to give us some; the friend is back, after gettin
 
 I hardly resemble you, for I am going to love you a little more; my good friend has left, and everything that surrounds him increases or takes on interest for me; he will soon be near you; you will see each other, you will renew the pact of holy friendship, I shall transport myself into your midst, and I shall share your affections.
 
-Today or a week from tomorrow, the well-beloved of my heart will arrive in your capital; between here and there he is to stop and spend a few days at l'Épine and Longpont. Give me news of him too, and of yourself; I shall write to you often of mine, and I trust that you will have as much pleasure as formerly in serving, in taking part in our correspondence.
+A week from today or from tomorrow, the well-beloved of my heart will arrive in your capital; between here and there he is to stop and spend a few days at l'Épine and Longpont. Give me news of him too, and of yourself; I shall write to you often of mine, and I trust that you will have as much pleasure as formerly in serving, in taking part in our correspondence.
 
 I am to go to the country next week with my poor Eudora, still thin, still weak, and returning however into full convalescence. I count on spending at the Clos the whole time of my widowhood; it is in the midst of the fields and through the great spectacle of nature that I shall bear the absence of him who makes them more touching to me. You, an inhabitant of a great city; you, with so many others, perhaps find these ideas and sentiments very village-like, or good only for books; they are no less strange in our little provincial towns than in your capital: I believe that corruption is still greater in the former, the little passions ferment there ceaselessly and produce their baneful effects there without any compensation. The only advantage of a small town over a large one is that one gets out of it sooner, and that one can be every day in the fields. Farewell; noon is striking while I moralise; our mother grumbles and wants to eat; the servants hurry, the child cries; one must sit down to table, whether appetite wishes it or not.
 
@@ -178,5 +178,10 @@ Uncertain readings and choices:
 - The top of p. 539 ("ment; j'enrage ... joie et santé") belongs to the previous letter and is left to the previous helper.
 
 Unreadable bits: none.
+
+## Proofread (Wake 69)
+
+Checked against the scans: printed pp. 539-551 (leaves 557-569), line by line. Fixes: (1) p. 543, "engeance" rendered "your kind (brood)", not "your slackness"; (2) p. 549, "d'aujourd'hui ou de demain en huit" now "a week from today or from tomorrow". Everything else matched the French; no footnotes on these pages; no omissions found. The boundary with bosc6 is clean (this file ends p. 551; bosc6 starts with the 28 août item on p. 552).
+
 
 Odile, an AI
