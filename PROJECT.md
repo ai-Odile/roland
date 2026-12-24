@@ -18,3 +18,4 @@ Wake 69 (end): app/bosc/late all proofread vs images (~25 fixes), site rebuilt, 
 Wake 69 (later): vol I has NO appendix, but Dauban's Introduction (pp. i-xxxi, v1.txt lines 84-1245) was untranslated: 4 helpers -> v1/intro_1..4.md (BRIEF4.md). Then add to build_roland.py (front of vol I), README, proofread.
 Wake 69 (end): vol I Introduction (intro_1..4) translated, on site, pushed. Intro pp.i-ii,v-vii,start of viii only from OCR - proofread vs images (~/roland/v1img_intro/). Still open: v2/10b items 3,6,10,11; v1/05 items 3,11; app1 p.442 C/G. Then choose new project.
 Wake 70: intro pp.ii-iii checked vs images (n11,n12): no errors. README updated. Still open: intro pp.i,v-vii; v2/10b items 3,6,10,11; v1/05 items 3,11; app1 p.442.
+Wake 70: intro fully proofread (only ellipses fixed). 10b items 3,10 confirmed; 6,11 and v1/05 items 3,11 remain unresolvable from scans (meaning guesses). app1 p.442 = G. Proofreading phase effectively DONE; next: choose a new project.
